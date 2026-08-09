@@ -1,0 +1,28 @@
+import { getEnv } from "@/utils/get-env.js";
+
+export const env = {
+  NODE_ENV: getEnv("NODE_ENV", "development"),
+  PORT: getEnv("PORT", "5000"),
+  BASE_PATH: getEnv("BASE_PATH", "/api"),
+
+  CORS_DEV_ORIGIN: getEnv("CORS_DEV_ORIGIN", ""),
+  CORS_PROD_ORIGIN: getEnv("CORS_PROD_ORIGIN", ""),
+
+  MONGO_URI: getEnv("MONGO_URI", ""),
+
+  JWT_ACCESS_TOKEN_SECRET: getEnv("JWT_ACCESS_TOKEN_SECRET", ""),
+  JWT_ACCESS_TOKEN_EXPIRES_IN: getEnv("JWT_ACCESS_TOKEN_EXPIRES_IN", "1h"),
+  JWT_REFRESH_TOKEN_SECRET: getEnv("JWT_REFRESH_TOKEN_SECRET", ""),
+  JWT_REFRESH_TOKEN_EXPIRES_IN: getEnv("JWT_REFRESH_TOKEN_EXPIRES_IN", "7d"),
+
+  SMTP_HOST: getEnv("SMTP_HOST", ""),
+  SMTP_PORT: getEnv("SMTP_PORT", "587"),
+  SMTP_USER: getEnv("SMTP_USER", ""),
+  SMTP_PASSWORD: getEnv("SMTP_PASSWORD", ""),
+
+  GOOGLE_CLIENT_ID: getEnv("GOOGLE_CLIENT_ID", ""),
+  GOOGLE_CLIENT_SECRET: getEnv("GOOGLE_CLIENT_SECRET", ""),
+  GOOGLE_CALLBACK_URL: getEnv("GOOGLE_CALLBACK_URL", ""),
+
+  FRONTEND_CALLBACK_URL: getEnv("FRONTEND_CALLBACK_URL", ""),
+} as const;

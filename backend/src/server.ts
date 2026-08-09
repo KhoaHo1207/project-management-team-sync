@@ -1,6 +1,7 @@
 import server from "@/app.js";
+import { env } from "@/config/env.config.js";
 
-const PORT = process.env.PORT || 5000;
+const PORT = env.PORT || 5000;
 
 server.listen(PORT, () => {
   console.log(
